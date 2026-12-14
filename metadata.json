@@ -1,0 +1,6 @@
+{
+  "name": "Dr C Zvakare — Specialist Surgical Care",
+  "description": "Specialist surgical consultations, clinical procedures, patient reviews, and practice location at 08 Hughes St, Masvingo, Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
